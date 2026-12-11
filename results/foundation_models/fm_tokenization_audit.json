@@ -1,0 +1,40 @@
+{
+  "n_hosts": 189,
+  "transformers_version": "5.24.1",
+  "models": [
+    {
+      "model": "ChemBERTa2_MTR",
+      "unit": "tokens including special tokens",
+      "revision": "66b895cab8adebea0cb59a8effa66b2020f204ca",
+      "cap": 512,
+      "max_length": 418,
+      "truncated_hosts": 0,
+      "hosts_with_unk": 0
+    },
+    {
+      "model": "ChemBERTa2_MLM",
+      "unit": "tokens including special tokens",
+      "revision": "ed8a5374f2024ec8da53760af91a33fb8f6a15ff",
+      "cap": 512,
+      "max_length": 418,
+      "truncated_hosts": 0,
+      "hosts_with_unk": 0
+    },
+    {
+      "model": "MoLFormer_XL",
+      "unit": "tokens including special tokens",
+      "revision": "361063d0ad524ef77cf39b08469f6be770dc550f",
+      "cap": null,
+      "max_length": 368,
+      "truncated_hosts": 0,
+      "hosts_with_unk": 1
+    },
+    {
+      "model": "UniMol_3D",
+      "unit": "heavy atoms",
+      "cap": 512,
+      "max_length": 228,
+      "truncated_hosts": 0
+    }
+  ]
+}

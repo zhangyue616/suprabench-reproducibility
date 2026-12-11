@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-06T06:33:19Z",
+  "rdkit_version": "2026.03.6",
+  "operational_parent_predicate_version": "structure-identity-b1-stage-a-supplement-v2",
+  "thermodynamic_constants": {
+    "R_kcal_mol_K": 0.00198720425864083,
+    "kJ_per_kcal": 4.184,
+    "formula_log10_Ka": "-dG_kcal_mol / (R_kcal_mol_K * T_K * ln(10))",
+    "formula_ln_Ka": "-dG_kcal_mol / (R_kcal_mol_K * T_K)"
+  },
+  "output_files": {
+    "harmonized_csv": {
+      "path": "data/external_itc/external_itc_harmonized.csv",
+      "sha256": "1babe4be3be98b6a27d0c8b04c769ba948021af5d04d3379e0b69dd0182a70ea",
+      "total_rows": 245,
+      "deduplicated_rows": 208,
+      "deduplicated_strict_itc_rows": 178
+    }
+  },
+  "repositories": [
+    {
+      "dataset_id": "OpenFF_Taproom",
+      "requested_url_resolution": "https://github.com/openforcefield/openff-host-guest-benchmark returns HTTP 404; resolved via conda-forge/taproom-feedstock to the canonical OpenFF-Evaluator / ForceBalance host-guest benchmark repository https://github.com/slochower/host-guest-benchmarks (package name: taproom, v0.2+)",
+      "repo_url": "https://github.com/slochower/host-guest-benchmarks",
+      "commit_sha": "06fe6e8ff316e2574f66dd8c849fda29c6868ca2",
+      "spdx_license": "MIT",
+      "open_license_verified": true,
+      "license_files": [
+        {
+          "repo_path": "LICENSE",
+          "local_path": "LICENSES/third_party/OpenFF_Taproom_LICENSE.txt",
+          "spdx": "MIT",
+          "copyright": "Copyright (c) 2019 David R. Slochower",
+          "sha256": "fa1ec282d4128e2d5fcac195f9a36adb2174ab42773c23dfd011d203eed444ae"
+        }
+      ],
+      "parsed_files": [
+        "taproom/systems/{acd,bcd,cb7,cb8,oah,oam}/{acd,bcd,cb7,cb8,oah,oam}.sdf",
+        "taproom/systems/*/*/guest.yaml",
+        "taproom/systems/*/*/measurement.yaml (126 files; note cb8/con/* read from git blob cache due to Windows CON device-name restriction)"
+      ],
+      "raw_total_rows": 126,
+      "structure_valid_finite_rows": 126,
+      "repackaged_sampl6_8_rows": 37,
+      "unique_non_sampl6_9_rows": 89,
+      "technique_counts_all": {
+        "ITC": 78,
+        "NMR": 48
+      },
+      "technique_counts_unique_non_sampl6_9": {
+        "ITC": 61,
+        "NMR": 28
+      }
+    },
+    {
+      "dataset_id": "SAMPL6",
+      "repo_url": "https://github.com/samplchallenges/SAMPL6",
+      "commit_sha": "c661d3985af7fa0ba8c64a1774cfb2363cd31bda",
+      "spdx_license": "MIT",
+      "open_license_verified": true,
+      "license_files": [
+        {
+          "repo_path": "LICENSE",
+          "local_path": "LICENSES/third_party/SAMPL6_LICENSE.txt",
+          "spdx": "MIT",
+          "copyright": "Copyright (c) 2017 Mobley Lab at UC Irvine",
+          "sha256": "010ef73fd30c62c4359f44dac885a9ce7a59b70f9f5f6340ffb1dbea1cfa47ff"
+        }
+      ],
+      "parsed_files": [
+        "host_guest/Analysis/ExperimentalMeasurements/experimental_measurements.csv",
+        "host_guest/OctaAcidsAndGuests/{OA,TEMOA}.sdf",
+        "host_guest/CB8AndGuests/CB8.sdf",
+        "host_guest_description.md"
+      ],
+      "raw_total_rows": 31,
+      "structure_valid_finite_rows": 31,
+      "technique_counts_all": {
+        "ITC": 31
+      }
+    },
+    {
+      "dataset_id": "SAMPL7",
+      "repo_url": "https://github.com/samplchallenges/SAMPL7",
+      "commit_sha": "56c855eb7b95c1aef968285c4f2e9fdc54352182",
+      "spdx_license": "MIT AND CC-BY-4.0",
+      "open_license_verified": true,
+      "license_files": [
+        {
+          "repo_path": "LICENSE",
+          "local_path": "LICENSES/third_party/SAMPL7_LICENSE.txt",
+          "spdx": "MIT",
+          "copyright": "Copyright (c) 2019 Mobley Lab at UC Irvine",
+          "sha256": "e86bfbced3465fd66443c6b565803d73e8c4843fac1e3afa4731697f5d83788f"
+        },
+        {
+          "repo_path": "LICENSE_other",
+          "local_path": "LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt",
+          "spdx": "CC-BY-4.0",
+          "copyright": "Creative Commons Attribution 4.0 International",
+          "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+        }
+      ],
+      "parsed_files": [
+        "host_guest/Analysis/ExperimentalMeasurements/experimental_measurements.csv",
+        "host_guest/GDCC_and_guests/host_files/{OA,exoOA}.sdf",
+        "host_guest/Isaacs_clip/host_files/trimertrip.sdf",
+        "host_guest/cyclodextrin_derivatives/host_files/{bCD,MGLab8..36}.sdf",
+        "host_guest_description.md"
+      ],
+      "raw_total_rows": 50,
+      "structure_valid_finite_rows": 49,
+      "skipped_non_binder_nan_ids": [
+        "exoOA-g1"
+      ],
+      "smiles_syntax_or_valence_repairs": {
+        "OA-g5, exoOA-g5": "OpenEye valence-4 neutral-N SMILES C[N](C)([CH2+])CCC1=CC=CC=C1 repaired to quaternary ammonium C[N+](C)(C)CCc1ccccc1",
+        "bCD-g2, MGLab_*-g2 (9 rows)": "OpenEye bracket order [N+H3] normalized to standard SMILES [NH3+]"
+      },
+      "technique_counts_all": {
+        "ITC": 48,
+        "NMR": 1
+      }
+    },
+    {
+      "dataset_id": "SAMPL8",
+      "repo_url": "https://github.com/samplchallenges/SAMPL8",
+      "commit_sha": "ae85dbd542fea45819112200b4247cddb2e1f331",
+      "spdx_license": "MIT AND CC-BY-4.0",
+      "open_license_verified": true,
+      "license_files": [
+        {
+          "repo_path": "LICENSE",
+          "local_path": "LICENSES/third_party/SAMPL8_LICENSE.txt",
+          "spdx": "MIT",
+          "copyright": "Copyright (c) 2020 samplchallenges",
+          "sha256": "3f51581600cbeeeafa2dd01b994e8b5ae2fd2541f7216cc0f79016074f0addc2"
+        },
+        {
+          "repo_path": "LICENSE_other",
+          "local_path": "LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt",
+          "spdx": "CC-BY-4.0",
+          "copyright": "Creative Commons Attribution 4.0 International",
+          "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+        }
+      ],
+      "parsed_files": [
+        "host_guest/Analysis/ExperimentalMeasurements/experimental_measurements.csv",
+        "host_guest/CB8/host_files/CB8.sdf",
+        "host_guest/GDCC/host_files/{TEMOA,TEEtOA}.sdf",
+        "host_guest/CB8/README.md",
+        "host_guest/GDCC/README.md"
+      ],
+      "raw_total_rows": 17,
+      "structure_valid_finite_rows": 16,
+      "skipped_non_binder_nan_ids": [
+        "TEETOA-G3"
+      ],
+      "technique_counts_all": {
+        "ITC": 15,
+        "NMR": 1
+      }
+    },
+    {
+      "dataset_id": "SAMPL9",
+      "repo_url": "https://github.com/samplchallenges/SAMPL9",
+      "commit_sha": "22aa2df3a086f5f0ca49dab8f8d75e5e0305445b",
+      "spdx_license": "MIT AND CC-BY-4.0",
+      "open_license_verified": true,
+      "license_files": [
+        {
+          "repo_path": "LICENSE",
+          "local_path": "LICENSES/third_party/SAMPL9_LICENSE.txt",
+          "spdx": "MIT",
+          "copyright": "Copyright (c) 2021 The SAMPL Challenges",
+          "sha256": "5d3c77122e9400c277eaaebfdb7d67710515771dc1b5bdcf6cb34ba53bb1cdae"
+        },
+        {
+          "repo_path": "LICENSE_other",
+          "local_path": "LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt",
+          "spdx": "CC-BY-4.0",
+          "copyright": "Creative Commons Attribution 4.0 International",
+          "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448"
+        }
+      ],
+      "parsed_files": [
+        "experimental_data/experimental_measurements.csv",
+        "host_guest/WP6/host_files/WP6.sdf",
+        "host_guest/bCD/host_files/{B-CD,H26DM-B-CD}.sdf",
+        "host_guest/WP6/README.md",
+        "host_guest/bCD/README.md"
+      ],
+      "raw_total_rows": 23,
+      "structure_valid_finite_rows": 23,
+      "technique_counts_all": {
+        "ITC": 23
+      }
+    }
+  ],
+  "host_family_distribution": {
+    "all_245_rows": {
+      "cucurbituril": 83,
+      "cavitand": 77,
+      "cyclodextrin": 72,
+      "pillararene": 13
+    },
+    "deduplicated_208_rows": {
+      "cyclodextrin": 71,
+      "cucurbituril": 63,
+      "cavitand": 61,
+      "pillararene": 13
+    },
+    "deduplicated_178_itc_rows": {
+      "cyclodextrin": 71,
+      "cucurbituril": 48,
+      "cavitand": 46,
+      "pillararene": 13
+    }
+  },
+  "suprabench_crosscheck": {
+    "suprabench_clean_cond_csv": "data/clean/suprabench_bap_clean_cond.csv",
+    "curation_47_groups_tsv": "curation/47_groups_curation_table.tsv",
+    "forensic_representation_notes": [
+      "Alpha-CD and Beta-CD SDFs in Taproom/SAMPL7/SAMPL9 match SupraBench canonical & operational-parent keys identically (36 deduplicated rows).",
+      "Achiral/meso macrocycles CB7, CB8, OA, exoOA, and TEEtOA carry 3D-derived @/@@ bridgehead flags in Taproom/SAMPL SDFs whereas SupraBench (IDs 188, 11, 15, 6, 5) omits some or all meso @ flags; stereo_agnostic_op_host_smiles resolves all 5 hosts cleanly.",
+      "SupraBench host ID 18 ('tetra-endo-methyl octa acid cavitand') has its 4 methyls drawn on the lower resorcinarene bowl instead of the upper benzoate rim (TEMOA), and SupraBench host ID 20 ('carboxylate pillar[6]arene', WP6) has 1 dearomatized cyclohexadiene ring (C66H62O36 vs C66H60O36) + 2 carbonate arms; sb_overlap_chem_equiv_pair explicitly links these so transfer splits are 100% leak-proof.",
+      "None of the 3 unresolved name-SMILES conflict groups (G01, G02, G03) in 47_groups_curation_table.tsv affect external overlap counts (v2_parent_neutralized and v2_reviewed_only_parent give identical overlap=36)."
+    ],
+    "all_245_rows": {
+      "n_rows": 245,
+      "n_unique_op_parent_pairs": 207,
+      "overlap_exact_canonical_pair": 36,
+      "overlap_op_parent_pair_v2": 36,
+      "overlap_op_reviewed_pair_47groups": 36,
+      "overlap_chem_equiv_pair_leakproof": 129,
+      "strictly_pair_disjoint_op_parent": 209,
+      "strictly_guest_and_pair_disjoint_op_parent": 111,
+      "strictly_pair_disjoint_leakproof": 116,
+      "strictly_guest_and_pair_disjoint_leakproof": 70,
+      "strictly_host_disjoint_leakproof": 37,
+      "strictly_host_guest_and_pair_disjoint_leakproof": 7,
+      "scale_verification_op_parent": {
+        "n": 36,
+        "pearson_r_y_vs_log10_Ka": 0.999962,
+        "mae_y_vs_log10_Ka": 0.002575,
+        "median_abs_diff_y_vs_log10_Ka": 0.000496,
+        "mae_y_vs_ln_Ka": 2.910657,
+        "mae_y_vs_neg_dG_kcal": 0.814357
+      },
+      "scale_verification_chem_equiv": {
+        "n": 129,
+        "pearson_r_y_vs_log10_Ka": 0.991175,
+        "mae_y_vs_log10_Ka": 0.103784,
+        "median_abs_diff_y_vs_log10_Ka": 0.004686,
+        "mae_y_vs_ln_Ka": 5.161637,
+        "mae_y_vs_neg_dG_kcal": 1.415388
+      }
+    },
+    "deduplicated_208_rows": {
+      "n_rows": 208,
+      "n_unique_op_parent_pairs": 200,
+      "overlap_exact_canonical_pair": 36,
+      "overlap_op_parent_pair_v2": 36,
+      "overlap_op_reviewed_pair_47groups": 36,
+      "overlap_chem_equiv_pair_leakproof": 114,
+      "strictly_pair_disjoint_op_parent": 172,
+      "strictly_guest_and_pair_disjoint_op_parent": 85,
+      "strictly_pair_disjoint_leakproof": 94,
+      "strictly_guest_and_pair_disjoint_leakproof": 53,
+      "strictly_host_disjoint_leakproof": 37,
+      "strictly_host_guest_and_pair_disjoint_leakproof": 7,
+      "scale_verification_op_parent": {
+        "n": 36,
+        "pearson_r_y_vs_log10_Ka": 0.999962,
+        "mae_y_vs_log10_Ka": 0.002575,
+        "median_abs_diff_y_vs_log10_Ka": 0.000496,
+        "mae_y_vs_ln_Ka": 2.910657,
+        "mae_y_vs_neg_dG_kcal": 0.814357
+      },
+      "scale_verification_chem_equiv": {
+        "n": 114,
+        "pearson_r_y_vs_log10_Ka": 0.99186,
+        "mae_y_vs_log10_Ka": 0.103361,
+        "median_abs_diff_y_vs_log10_Ka": 0.006526,
+        "mae_y_vs_ln_Ka": 5.088678,
+        "mae_y_vs_neg_dG_kcal": 1.395506
+      }
+    },
+    "deduplicated_178_itc_rows": {
+      "n_rows": 178,
+      "n_unique_op_parent_pairs": 172,
+      "overlap_exact_canonical_pair": 36,
+      "overlap_op_parent_pair_v2": 36,
+      "overlap_op_reviewed_pair_47groups": 36,
+      "overlap_chem_equiv_pair_leakproof": 97,
+      "strictly_pair_disjoint_op_parent": 142,
+      "strictly_guest_and_pair_disjoint_op_parent": 76,
+      "strictly_pair_disjoint_leakproof": 81,
+      "strictly_guest_and_pair_disjoint_leakproof": 44,
+      "strictly_host_disjoint_leakproof": 37,
+      "strictly_host_guest_and_pair_disjoint_leakproof": 7,
+      "scale_verification_op_parent": {
+        "n": 36,
+        "pearson_r_y_vs_log10_Ka": 0.999962,
+        "mae_y_vs_log10_Ka": 0.002575,
+        "median_abs_diff_y_vs_log10_Ka": 0.000496,
+        "mae_y_vs_ln_Ka": 2.910657,
+        "mae_y_vs_neg_dG_kcal": 0.814357
+      },
+      "scale_verification_chem_equiv": {
+        "n": 97,
+        "pearson_r_y_vs_log10_Ka": 0.994507,
+        "mae_y_vs_log10_Ka": 0.089532,
+        "median_abs_diff_y_vs_log10_Ka": 0.003907,
+        "mae_y_vs_ln_Ka": 5.154535,
+        "mae_y_vs_neg_dG_kcal": 1.424179
+      }
+    }
+  }
+}

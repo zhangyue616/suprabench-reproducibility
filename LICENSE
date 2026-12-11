@@ -1,0 +1,10 @@
+This repository uses file-level SPDX licensing recorded in FILE_LICENSES.tsv.
+
+Original software, benchmark pipelines, figure generators, and documentation
+authored by Yue Zhang are licensed under the MIT License (LICENSES/MIT.txt).
+
+Curated benchmark tables, canonical split indices, saved predictions, and
+figures are licensed under Creative Commons Attribution 4.0 International
+(LICENSES/CC-BY-4.0.txt) with retained attribution to SupraBench, SupraBank,
+OpenFF Taproom, and SAMPL6-SAMPL9. Verbatim upstream third-party licenses
+are archived in LICENSES/third_party/. See LICENSING.md and THIRD_PARTY.md.

@@ -1,0 +1,151 @@
+path	file_role	spdx_license	attribution
+.gitattributes	software_or_doc	MIT	Yue Zhang (2026)
+.github/workflows/verify.yml	software_or_doc	MIT	Yue Zhang (2026)
+.gitignore	software_or_doc	MIT	Yue Zhang (2026)
+CITATION.cff	software_or_doc	MIT	Yue Zhang (2026)
+curation/47_GROUPS_CHEMIST_ADJUDICATION_SHEET.md	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_curation_table.tsv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_01.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_02.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_03.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_04.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_05.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_06.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_07.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_08.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_structures_page_09.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/47_groups_summary_table.tsv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+curation/build_curation_package.py	software_or_doc	MIT	Yue Zhang (2026)
+curation/host_family_audit.tsv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/canonical_row_keys.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/folds_double_canonical.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/folds_family_canonical.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/folds_guest_canonical.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/folds_host_canonical.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/canonical_cpu/folds/inner_folds_140.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/clean/suprabench_bap_clean_cond.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/external_itc/external_itc_harmonized.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/external_itc/EXTERNAL_LICENSE_MANIFEST.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/figure_display/Figure_S2_display_revised.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/folds_double_cold_heldout_groups.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/folds_double_cold_test.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/folds_family_cold.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/folds_random.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/guest_id_map.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+data/folds/host_id_map.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+environment_lock.txt	software_or_doc	MIT	Yue Zhang (2026)
+figures/Figure_1.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_1.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_2.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_2.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_3.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_3.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_4.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_4.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_5.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_5.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_6.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_6.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S1.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S1.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S2.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S2.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S3.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S3.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S4.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S4.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S5.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S5.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S6.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/Figure_S6.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/RENDERING_RECEIPT.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/TOC_Graphic.pdf	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+figures/TOC_Graphic.png	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+LICENSE	software_or_doc	MIT	Yue Zhang (2026)
+LICENSES/CC-BY-4.0.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/MIT.txt	license_text	NOASSERTION	Copyright (c) 2026 Yue Zhang (MIT license text)
+LICENSES/third_party/OpenFF_Taproom_LICENSE.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/third_party/SAMPL6_LICENSE.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/third_party/SAMPL7_LICENSE.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/third_party/SAMPL8_LICENSE.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSES/third_party/SAMPL9_LICENSE.txt	license_text	NOASSERTION	Upstream verbatim license text
+LICENSING.md	software_or_doc	MIT	Yue Zhang (2026)
+README.md	software_or_doc	MIT	Yue Zhang (2026)
+requirements-archival.txt	software_or_doc	MIT	Yue Zhang (2026)
+requirements-verify.txt	software_or_doc	MIT	Yue Zhang (2026)
+results/complementarity_3d/comp3d_canonical_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_external_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_external_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_family_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_feature_importance.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_internal_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_low_sim_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_macrocycle_fidelity.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/comp3d_paired_bootstrap.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/mol3d_conformer_ledger.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/complementarity_3d/proxy2d_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/blending_gating_external_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/blending_gating_internal_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/conformal_canonical_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/conformal_coverage_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/conformal_family_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/conformal_and_calibration/fewshot_maximin_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/aggregation_decomposition_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/bootstrap_cis_revised_canonical.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/calibration_design_benchmark.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/e1_purge_arm_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/external_fewshot_calibration.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/external_zeroshot_benchmark.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/family_feature_ablations.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/few_shot_family_calibration_revised.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/hpo_selected_configs.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/inner_support_audit.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/learning_curves.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/low_sim_revised.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/predictions_revised_canonical.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/predictions_revised_family.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/revised_metrics_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/rf_leaf_provenance.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/thermodynamic_scale_proof.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/treeshap_32d_family.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/tuned_curation_bracketing_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/core_benchmark/tuned_e1_purge_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_canonical_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_double_cold_bootstrap.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_external_calibration_detail.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_external_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_family_preds.parquet	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_internal_summary.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_leakage_audit.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_license_manifest.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/foundation_models/fm_tokenization_audit.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c1_franks_masson_external.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c1_franks_masson_internal.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c1_treeshap_kcal_by_family.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c2_chirality_cold_eval.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c2_chirality_pairs_and_models.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c2_protonation_and_medium_strata.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c3_macrocycle_open_pore_audit.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c3_open_pore_3d_external.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c3_open_pore_3d_internal.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c3_open_pore_paired_bootstrap.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c4_applicability_domain_physics.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c4_catalog_10reagent_panel.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/c4_maximin_chemical_mechanism.csv	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+results/supramolecular_chemistry/chemistry_leakage_audit.json	curated_data_or_figure	CC-BY-4.0	Yue Zhang (2026); retains SupraBench/SupraBank/OpenFF/SAMPL6-9 attribution
+scripts/analysis/run_3d_complementarity.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/analysis/run_conformal_and_calibration.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/analysis/run_foundation_models.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/analysis/run_supramolecular_chemistry.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/build_external_itc_harmonized.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/run_calibration_design_benchmark.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/run_external_and_treeshap_analyses.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/run_few_shot_calibration_revised.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/run_inductive_benchmark.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/core_benchmark/run_stats_and_calibration.py	software_or_doc	MIT	Yue Zhang (2026)
+scripts/figures/render_jcim_figures.py	software_or_doc	MIT	Yue Zhang (2026)
+THIRD_PARTY.md	software_or_doc	MIT	Yue Zhang (2026)
+verify_reproducibility_v2.py	software_or_doc	MIT	Yue Zhang (2026)
+FILE_LICENSES.tsv	license_metadata	CC-BY-4.0	Yue Zhang (2026)
+PUBLIC_REPO_V2_MANIFEST.json	license_metadata	CC-BY-4.0	Yue Zhang (2026)

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article and exact release version v2.0.0."
+type: software
+title: "Cold-Split Transfer Regimes, Cross-Family Tree Bias, and Few-Guest Calibration in Supramolecular Host-Guest Affinity Prediction (v2.0.0)"
+authors:
+  - family-names: "Zhang"
+    given-names: "Yue"
+    email: "zy616@njust.edu.cn"
+    affiliation: "School of Computer Science and Engineering, Nanjing University of Science and Technology"
+version: "2.0.0"
+date-released: 2026-12-10
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/zhangyue616/suprabench-reproducibility"
+preferred-citation:
+  type: article
+  title: "Cold-Split Transfer Regimes, Cross-Family Tree Bias, and Few-Guest Calibration in Supramolecular Host-Guest Affinity Prediction"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Yue"
+      email: "zy616@njust.edu.cn"
+      affiliation: "School of Computer Science and Engineering, Nanjing University of Science and Technology"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2026

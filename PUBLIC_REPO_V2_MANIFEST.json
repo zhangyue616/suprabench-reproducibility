@@ -1,0 +1,1053 @@
+{
+  "repository": "https://github.com/zhangyue616/suprabench-reproducibility",
+  "version": "2.0.0",
+  "utc": "2026-12-10T16:31:59.388412+00:00",
+  "file_count": 149,
+  "total_packaged_files_including_manifest": 150,
+  "total_bytes": 146766678,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "file_role": "software_or_doc",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "file_role": "software_or_doc",
+      "bytes": 428,
+      "sha256": "2d3dc8d4ee4489893c7ee21c67ff098a429c470b070021b822532036ce3a310d",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": ".gitignore",
+      "file_role": "software_or_doc",
+      "bytes": 41,
+      "sha256": "05a33e9bd18d8699da9578e8487d9ee5f5d6e996f97567e539419b3305864b56",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "CITATION.cff",
+      "file_role": "software_or_doc",
+      "bytes": 1065,
+      "sha256": "9a96d07656cec03f27ca143e953fd852ef92a344d3051ce86416e02570387bb6",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "curation/47_GROUPS_CHEMIST_ADJUDICATION_SHEET.md",
+      "file_role": "curated_data_or_figure",
+      "bytes": 29339,
+      "sha256": "a1f31b6a54f8871c0ace3dd18f9ec87e96abf464b55a7ea3ad82b5c990d647b8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_curation_table.tsv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 59241,
+      "sha256": "ad3586c15af471328286a6d02409458b401c7935f990f66ce8148d3ad726d7f0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_01.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1217936,
+      "sha256": "c11a8c78181390800c1090accfcd8ead3099ece1132bf4a51867028e09812ed4",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_02.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1061187,
+      "sha256": "54007c0ba3287cab8a2d096fb96e09f311a17cead614da185d2038ec340b3996",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_03.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 990730,
+      "sha256": "3752018c42fe6bfe47e2150beb278b965f26e5e839100bec94ddfb22a6b7f408",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_04.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1043396,
+      "sha256": "e217603d3dec4c3eb330ee7c3e6bfca69d4222c4137ed4ebafa7cc185d6ba9b1",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_05.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1005862,
+      "sha256": "67cc6a8bd45a70df4bc08c2f0dff7f0c72c96ed55947e433ab82edd56f646040",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_06.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1041951,
+      "sha256": "2888bbb20c6c9183ebc2688617afaa176c5b643a006f926db5c2a678737da11e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_07.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1044596,
+      "sha256": "435856ceec1f253c288bb423ffdec0e4ac67e8b05452353a247291d432147d33",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_08.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 994379,
+      "sha256": "028c61d445bdbbcc7be61a8ed0a3733da2eea6c3a36e371a8ef4f4e71ff57de8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_structures_page_09.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1131503,
+      "sha256": "ce4158a641533755bdeb645bb8359f598fcb305072763b6371540083a27bb6f4",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/47_groups_summary_table.tsv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 28825,
+      "sha256": "fe7a626696a4248e5e65e8862cb7b4d682df357906c295a4ad047cc2ae81831a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "curation/build_curation_package.py",
+      "file_role": "software_or_doc",
+      "bytes": 57293,
+      "sha256": "99943e5751c9ff13c728f01e956a1ca77c994522725df6502d1a9df16c3e9f16",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "curation/host_family_audit.tsv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 106338,
+      "sha256": "315c70f6c82c4ec0e26ad709ef2101360c92109fbc19a797d2cb63ddc297a057",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/canonical_row_keys.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 362362,
+      "sha256": "6e79e7e99a7bb27d1ee767e2f714b5d79ccf2acca68e568a2f9fa99c8541355a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/folds_double_canonical.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 4701311,
+      "sha256": "37d529b2f7ea7b07bb3f4ec18db8fe8aa0c2bb1550af6c65c41299770633de22",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/folds_family_canonical.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3281436,
+      "sha256": "fc3fd2237c29e08c4f9a5600125db50c7265fc78ef6876c0825698e23645ad1b",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/folds_guest_canonical.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1920461,
+      "sha256": "48c70058bb4d00d08c849901c288a6cc43571e6105e15d475388ebcafdcfd23c",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/folds_host_canonical.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1908546,
+      "sha256": "a8f8d0e1b411fadcd9125a437c9b0bd3c1b454309ab4077f76e083d5a2226ed7",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/canonical_cpu/folds/inner_folds_140.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 9148876,
+      "sha256": "cb19e1315012fe53e0f4dfed844ef779591c51bef0fa344872d13585097f09c6",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/clean/suprabench_bap_clean_cond.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 737856,
+      "sha256": "4f9981100f01fffe4d886061b5060128481b49ad11d679ab1c2377da9fe88c97",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/external_itc/external_itc_harmonized.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 499848,
+      "sha256": "1babe4be3be98b6a27d0c8b04c769ba948021af5d04d3379e0b69dd0182a70ea",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/external_itc/EXTERNAL_LICENSE_MANIFEST.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 12882,
+      "sha256": "532027c2ef3165ca447016864c46af9fcc153d4856f286d4099acb58ab3b1d2e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/figure_display/Figure_S2_display_revised.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 9802,
+      "sha256": "fbb37709c89a6dfa27d23755a39c7e84c8505d103411afd89a58450d121e3fc0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/folds_double_cold_heldout_groups.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 81089,
+      "sha256": "75392ae76c94d96324c85e24f781586fee45149bc912bca147891117af33c826",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/folds_double_cold_test.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 136272,
+      "sha256": "6a09fe1d2e937753c827d1c09a68e9ed768fd8fe8064fe25c0cbd538cb97ad71",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/folds_family_cold.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 194756,
+      "sha256": "14cd8cf507085212946cfc978759895ad908f628cec2af137f677b0fb8ab282d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/folds_random.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 177376,
+      "sha256": "adb2212e68e5a0f96bb3d31528b8d819000b39e3df1c09d815cb3ff1efe4dc29",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/guest_id_map.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 51262,
+      "sha256": "68729ea059a0e46d5fa945bcbe5263d374cb82a0134537f70beda1c9ba69fee8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "data/folds/host_id_map.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 43929,
+      "sha256": "d283bc5ef7f63999137875262eaae9a64a16f2f4abbb582a0fb3580e37227549",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "environment_lock.txt",
+      "file_role": "software_or_doc",
+      "bytes": 487,
+      "sha256": "6734ca2c75f4e55ce3c8737e1794596a18941eec8bd72e3a7027cf0af0566967",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "figures/Figure_1.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 833253,
+      "sha256": "1458a87305c07842a2f7b73214c4953c232b97739ee816716018b41066715a67",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_1.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1432043,
+      "sha256": "ee1a900c32efd32213711e901a87f190c0325ae817a9bc4ceb82e28e719bd114",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_2.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 172567,
+      "sha256": "e6b3398c2350f148e850ff3a8e3a3b14adf582458415545fd1f61f56e30c5ce8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_2.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 441637,
+      "sha256": "2846a3626735a0eb01e7e60d247849dc67586074b8f7684093771c3dcfb4b543",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_3.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 84508,
+      "sha256": "0d90713f6f3a4acf3d6b70e6a551b3966564ad54263ec81419e5fb502e224421",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_3.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 582055,
+      "sha256": "32b5e9ec98e9c605ef2a26758742cea631b59d5f3b1b4f8c374a6416d0c8957e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_4.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 770407,
+      "sha256": "7a4dbad297ebabfa458f30a4781fd3ee2e181b620a776cea17d20d61084c1829",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_4.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1563548,
+      "sha256": "e06d1f90a39a81a0d9d2f7842629a90e848e6d54ddbcbf96e319849b2bb5de68",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_5.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 156786,
+      "sha256": "07f4891cf0b7b35d56ad4dfde05cd639c2bf44cb60a96de7d0585dad8e5d9df4",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_5.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 737925,
+      "sha256": "af31de9db4019ef7d0b222cf39f3216e27b80134e09169a9e407663b576fb2c8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_6.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 151980,
+      "sha256": "5e8dc871aec724cb1e6bf8e9e56c6aaa7c0cf5b9451f73d1ce2d776bcc297a3d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_6.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 817213,
+      "sha256": "a188aee176638ad8c5ee1762a38207c61da4da0fa1b398a4403577cc5dc8afae",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S1.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 59343,
+      "sha256": "da97e07309b384126d03ae4428445ba6d7b857fc07e900f74a3f8d30f753e8db",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S1.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 543153,
+      "sha256": "926da33166da0a6f712e40ae76e708bc061e4e8ec6520b6735a4e5971c0becb8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S2.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 68333,
+      "sha256": "4317a44411be00abfd6166d5e6a2af07b8949294e35738b644fa691680f1b998",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S2.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 531206,
+      "sha256": "677b3488a08cec6fd384c8b7ddce72a0955ddc5a221881c00679c52f5604324a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S3.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 52300,
+      "sha256": "642663c6fd47df42bd2b5aa941a1d18de0b3e5ae6a7f4544a2a57b78cf53b43e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S3.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 303865,
+      "sha256": "5760f75725ece14c9688828cb56ee0d00dd3261a5250c6002336d9712e4ec429",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S4.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 63546,
+      "sha256": "7c1aa625cd2e0a7a7a390292baf6b497d0566c7cbe47435acf9674eba036f572",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S4.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 621863,
+      "sha256": "7db6c962ad81173dc514312cb1e27b0c4cd8c18cd37ff7590db99c0a0f57644f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S5.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 61713,
+      "sha256": "354bf1443c07c3a39519533641b0019f64b47cb367709f32351f4ea2b0f4c445",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S5.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 555474,
+      "sha256": "3d8756163d8f59a930473baeb74ff7dc0100df3621046f675be8b09104fc386d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S6.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 65945,
+      "sha256": "b57952b89fdf87c2ea32c9421140e3f5272fa5e4b562a1555b70825d2e74f9d7",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/Figure_S6.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 558593,
+      "sha256": "068e96b5b3f658b66bdc668ce051c0e56cdbeee69a448e282280178be23805b8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/RENDERING_RECEIPT.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3336,
+      "sha256": "a4c028559621c87beb20412d773000875e00bf1df09ed3bb473c043b0c55b70d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/TOC_Graphic.pdf",
+      "file_role": "curated_data_or_figure",
+      "bytes": 198347,
+      "sha256": "0e95bb2299b7d02008c8f5b345c974ca8c9c9bcb57e28b2b71037f224e894dba",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "figures/TOC_Graphic.png",
+      "file_role": "curated_data_or_figure",
+      "bytes": 377305,
+      "sha256": "c3db9bf5eab835b3033fecc55651e60b303d4f716f2cd75a6b37581073fa1814",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "LICENSE",
+      "file_role": "software_or_doc",
+      "bytes": 609,
+      "sha256": "aeb243bcbc71d93322bd516feb40728c2e457fc55ba1df23cdb6a8ea12b8ee98",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "file_role": "license_text",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "file_role": "license_text",
+      "bytes": 1066,
+      "sha256": "532a1c84195ee9e3fba0a2e63f088a996c1ff3073ee60a5745d92f0d4c43bff4",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/OpenFF_Taproom_LICENSE.txt",
+      "file_role": "license_text",
+      "bytes": 1075,
+      "sha256": "fa1ec282d4128e2d5fcac195f9a36adb2174ab42773c23dfd011d203eed444ae",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/SAMPL6_LICENSE.txt",
+      "file_role": "license_text",
+      "bytes": 1080,
+      "sha256": "010ef73fd30c62c4359f44dac885a9ce7a59b70f9f5f6340ffb1dbea1cfa47ff",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt",
+      "file_role": "license_text",
+      "bytes": 18652,
+      "sha256": "cce5d01fa4a83b794271bd2c28cffdf99afd43c803e6ddefddae39b591ea7448",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/SAMPL7_LICENSE.txt",
+      "file_role": "license_text",
+      "bytes": 1080,
+      "sha256": "e86bfbced3465fd66443c6b565803d73e8c4843fac1e3afa4731697f5d83788f",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/SAMPL8_LICENSE.txt",
+      "file_role": "license_text",
+      "bytes": 1072,
+      "sha256": "3f51581600cbeeeafa2dd01b994e8b5ae2fd2541f7216cc0f79016074f0addc2",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSES/third_party/SAMPL9_LICENSE.txt",
+      "file_role": "license_text",
+      "bytes": 1077,
+      "sha256": "5d3c77122e9400c277eaaebfdb7d67710515771dc1b5bdcf6cb34ba53bb1cdae",
+      "spdx_license": "NOASSERTION"
+    },
+    {
+      "path": "LICENSING.md",
+      "file_role": "software_or_doc",
+      "bytes": 1365,
+      "sha256": "4a931e7a6ec8c0f1834b1fcd377d6955472ba9ea8c3539a3b2be38f293095cbd",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "README.md",
+      "file_role": "software_or_doc",
+      "bytes": 11237,
+      "sha256": "13278742aa4d371f9b400a7bb751dd3f3fab30d4ee4e538afe518bb32579beec",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "requirements-archival.txt",
+      "file_role": "software_or_doc",
+      "bytes": 487,
+      "sha256": "6734ca2c75f4e55ce3c8737e1794596a18941eec8bd72e3a7027cf0af0566967",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "requirements-verify.txt",
+      "file_role": "software_or_doc",
+      "bytes": 194,
+      "sha256": "d2b2210e15e9eaf7051adb1a9a89326906e06dc1f2d875e741368c99f29dfbe2",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_canonical_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 2787759,
+      "sha256": "ccdc71673066102b49544a547f4180fde51e03106abe24aad2f693c9892d2dc0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_external_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 297661,
+      "sha256": "eb5988a1ee85b42a68e2bf7a754e2bc1da38ade4163c7737a30195c39521877f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_external_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 46550,
+      "sha256": "5f6a130cdddc3f24928c27a1bc9ee0ca533b4b28289d554255d3f84c2e3f186f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_family_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 950051,
+      "sha256": "966becad0f7f4ab8234079c2c780c907787dc53557378ec6ea59b1209af07e5d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_feature_importance.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 39560,
+      "sha256": "36e26fa76465d3b778cf6837d3a9c2acb95515970f82dc17e3c5d7bacbc2858f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_internal_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 110886,
+      "sha256": "4b2ecf2f1a6afa1e6f56751ba74f381bc95f9825a339edc7d58d56e8c31d2f73",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_low_sim_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 17235,
+      "sha256": "09769e47aaeedb3169a43a047f42499331bc6a6b7d31dac238cf052224428ee8",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_macrocycle_fidelity.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 7330,
+      "sha256": "f25190f451cf7dcc42a8e0095d26cb980e3cec25fe600dcb2bde961973271c89",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/comp3d_paired_bootstrap.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 97458,
+      "sha256": "65a2782bffbeee61e5a8883c218bc7918541414ccd83bf1cc4aa72074aaebc0e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/mol3d_conformer_ledger.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 443087,
+      "sha256": "0d24c10cff4515546edb1fa83d7c8c8b24dd56bdb4026b68644e940d724f5f6f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/complementarity_3d/proxy2d_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1021815,
+      "sha256": "06dd231c84ae1bd7be530dcac0afb2caaa095dbce364a6dcdd799ae9d773373b",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/blending_gating_external_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 31868,
+      "sha256": "67156cffaddbc7ab164d9c2ca4b715d52e87713a9c2db8205183f9d81b3d38e6",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/blending_gating_internal_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 34464,
+      "sha256": "7ca2e5cbc4af2fc8d580728fde1df552f7540bc8fdf83fef9d48d16590854287",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/conformal_canonical_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 12019611,
+      "sha256": "fd0f8971e3d948c597c79faa2e4617c231a31609d7cc620cf473d092006b312a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/conformal_coverage_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1436611,
+      "sha256": "27bfbb8b4bd4845964c90ef49f53b9ed5852e7521dd279b9ba779e2ef4cfab6b",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/conformal_family_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3485794,
+      "sha256": "02933514625d964cbc4bba5e1c8f07678df9f3d1770da37927a8c3eb5df4b87c",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/conformal_and_calibration/fewshot_maximin_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 63877,
+      "sha256": "f86663346bf9516a2149b86680b54b792f25c6afae4991314ff53e37d06eb00a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/aggregation_decomposition_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 2888,
+      "sha256": "e5abae2d35147fb73cb3e445ecf135f4d303be32ab7d8783cc23d58072dc3de0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/bootstrap_cis_revised_canonical.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 33646,
+      "sha256": "486607cd68ea3a97089cfa855f4fd197113f4bb4205b084c0b87701e88027e37",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/calibration_design_benchmark.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 125686,
+      "sha256": "bbc4f5c13f13d9d9184d447969fc45c67e79cb3705833a2b9bacddab6d004584",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/e1_purge_arm_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3705,
+      "sha256": "46fb15957d354613b9afc83dd3e90ab449dd804309ab2c510e4a80eb4db48ddf",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/external_fewshot_calibration.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 22663,
+      "sha256": "16cadd5315d1aeda064970bf3b85658b4682441491f8a9c5c33f24d4ea1c3ec0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/external_zeroshot_benchmark.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 21661,
+      "sha256": "2111acbb0b892790904952713837e81b97ca83d10be4376548ee8525904625cf",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/family_feature_ablations.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 4262,
+      "sha256": "4231e013acd84708a6cc6a0acf110fb44e9bafa5a9d5d3e6f54700ec3127bbc9",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/few_shot_family_calibration_revised.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 97947,
+      "sha256": "225234472e07fca2246cbd1d28b0e6f34542f099bcfc30ddff00d2a36709a96e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/hpo_selected_configs.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 87244,
+      "sha256": "7728d985c03b255b03afbe12fa98b920c4adbda8b3dc321bb0c3635444520b89",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/inner_support_audit.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 10346,
+      "sha256": "1f0aaa1f0794fc1795312baa27d5cd11939b4a903f5ea45f3854633bd6ec0e77",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/learning_curves.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 59280,
+      "sha256": "11232fdcab181ea6d3ab6703c369b7cdb101851de2f0b5f5bb6f8a8044a72b0d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/low_sim_revised.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 7707,
+      "sha256": "cdda800fe04cc2014892e64959b630c1088eb206824c3f65a534dd1d01dd9041",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/predictions_revised_canonical.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 6538598,
+      "sha256": "d982c06a2647784067242265fc49362f21628b44c8aba8fef77012a19c27c587",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/predictions_revised_family.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1824932,
+      "sha256": "7b182d254709c2a90f7bbaebd227f93d50d2f45a185084433a6da270aad36380",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/revised_metrics_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 66886,
+      "sha256": "98fdf0302fee74a857932a913f875750353e2230149c63bc0434a17aa6bb5105",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/rf_leaf_provenance.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3427,
+      "sha256": "d05eaafbf204e34891d8571d6848f3de0a852390e619be84bdb036593078c397",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/thermodynamic_scale_proof.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 2953,
+      "sha256": "28575aee51d7c58e1183d5e8beaab6022b03ac3867a6737443d767b9338cac47",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/treeshap_32d_family.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 37597,
+      "sha256": "4498d2483a3c29d2c5c08d9cd22cce506df98f47076ede64169c7df0af56329f",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/tuned_curation_bracketing_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3298,
+      "sha256": "5bab4431e0585b9da2b4039f5bc5e499fbd9728a9e02a888a63824c55a30a9ef",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/core_benchmark/tuned_e1_purge_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1810,
+      "sha256": "fdde8bd19c89dfc7f868a73e63781aa34a5ed9f0e069b2bcc95d1b57c7e1c877",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_canonical_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 6492833,
+      "sha256": "4fc575682f7ce73c0c11bbd3187214e47c14a44f5b877f5f6fd6e77dd14254ea",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_double_cold_bootstrap.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 9629,
+      "sha256": "8850391c2338849707c0bc40093da42f92c88e8911646f40c28e5aeb935c9906",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_external_calibration_detail.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 237111,
+      "sha256": "a37992bc77f6ea99c3a8ae6ef418b72da50c186cd6052faaad8054888f7fb932",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_external_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 68072,
+      "sha256": "b35409c6ee49ce81853cd298cf5fd52cc48d4489300ad477cc33a6dc6700f350",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_family_preds.parquet",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1878928,
+      "sha256": "7c8e9388e280ff317a5440d68850f198630b092f031d179bd80d5747a5d7efe1",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_internal_summary.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 70706,
+      "sha256": "f593f7aafbad72006efc0d654c1a4da4518cf61881e9dea44b50a55dcc6812d0",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_leakage_audit.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 367,
+      "sha256": "c22d8f661789231bec15882c976dd725c1bc22c4fe76f61e6bd35a92270e5073",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_license_manifest.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 5075,
+      "sha256": "4868e99ec8d03ee8db73cf00b86e572e98bfb64ea0b5c3f86c6c76ad6a676fde",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/foundation_models/fm_tokenization_audit.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 976,
+      "sha256": "d3912e455c652812c53c4ef100372c5ad59a5ab6bba67f8c9f9f78d238e87b51",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c1_franks_masson_external.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 273083,
+      "sha256": "1b4fb195a313ca7f47f4d0f9d2cda72573a03f09b9d9a5e8adef046b6440f0fe",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c1_franks_masson_internal.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3236605,
+      "sha256": "6ac3efefc21c5a2ff773051f136c82937fe9415e2c9c366f0f0391b9389188e9",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c1_treeshap_kcal_by_family.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1682455,
+      "sha256": "b94caedcdc1dafaa92507b70abe3424db800e877d8665a32c62eff3c4bef904a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c2_chirality_cold_eval.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 2810145,
+      "sha256": "fdec310457027c647c317fd72849cfe0264abccd92b93417fc1da10b3f899843",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c2_chirality_pairs_and_models.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1121537,
+      "sha256": "cda417a997fcc4ff16d6d7d1f857b49c63ee79333c03ca5d96556bce16bb05fb",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c2_protonation_and_medium_strata.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 7101999,
+      "sha256": "aded5a574d442fd48d3f81467a4809af2010e6f2030857eaa727a19dc431fced",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c3_macrocycle_open_pore_audit.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 4684845,
+      "sha256": "85b3ff0d6664bf7278a67cd37ee310f8b024e26b445dbb3b8f2a1ceccb5c9c1e",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c3_open_pore_3d_external.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 208321,
+      "sha256": "9ae0aedd143c89d96c19657d2f2e43fae7dbc46de0e000ba949afeb31e1d0834",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c3_open_pore_3d_internal.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 1142681,
+      "sha256": "fd5ce320509d642b55f0c7b92836a8dcf279c96d512073d37c1766cf8e2dca1a",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c3_open_pore_paired_bootstrap.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 6207,
+      "sha256": "bc857173f4df84ef0af2287324dea380b0d9b9d21844e20b42698fdfcdd3a9e2",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c4_applicability_domain_physics.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 620387,
+      "sha256": "2cd5c04a39659709cc9b176e22a57abcd29185df934dc801cf30633ec7de5742",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c4_catalog_10reagent_panel.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 57735,
+      "sha256": "3e6b5e29fa26036a895c96dec393befa15765f0a1e264524b29f54fadde0ba74",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/c4_maximin_chemical_mechanism.csv",
+      "file_role": "curated_data_or_figure",
+      "bytes": 36934143,
+      "sha256": "79dc7aaa6e9273f927a849be73daf6b0710af81919ce42cc91e30f775363df8d",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "results/supramolecular_chemistry/chemistry_leakage_audit.json",
+      "file_role": "curated_data_or_figure",
+      "bytes": 3593,
+      "sha256": "86718757f2e945f5370e882a64b1993f0c32541615473b2986dfadd0db6097a9",
+      "spdx_license": "CC-BY-4.0"
+    },
+    {
+      "path": "scripts/analysis/run_3d_complementarity.py",
+      "file_role": "software_or_doc",
+      "bytes": 113638,
+      "sha256": "f8dbe368acd171f1944500889ab9472968dcc30743dc34d030dc481cbc35f6e6",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/analysis/run_conformal_and_calibration.py",
+      "file_role": "software_or_doc",
+      "bytes": 142799,
+      "sha256": "ca6a455132611e2d4768d2c260e6b057c834239ad7f0ec1fa3b58995fa537c61",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/analysis/run_foundation_models.py",
+      "file_role": "software_or_doc",
+      "bytes": 126584,
+      "sha256": "b7080ddd0b926c2a82688bf17ef42cd5c9bb2a01f6f68be649f827a57ec1ca54",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/analysis/run_supramolecular_chemistry.py",
+      "file_role": "software_or_doc",
+      "bytes": 167490,
+      "sha256": "3620ebbc76ad604e4c3a571c6a084545f1c4ea8595fd293855ddc854058c515e",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/build_external_itc_harmonized.py",
+      "file_role": "software_or_doc",
+      "bytes": 52967,
+      "sha256": "978f679563a52258e564799dd899d7d5aefd5b9a6992ee9c5cdcff96497cbc4b",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/run_calibration_design_benchmark.py",
+      "file_role": "software_or_doc",
+      "bytes": 13426,
+      "sha256": "1aafac233328577b9eca4205bf572ae1e8c79c3f776ffeaae6ba8902592becc2",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/run_external_and_treeshap_analyses.py",
+      "file_role": "software_or_doc",
+      "bytes": 58547,
+      "sha256": "10bfb67bf6ed15241d5cfc765af869f7e97e0d2ee241e933e06d8d1f0e791a0f",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/run_few_shot_calibration_revised.py",
+      "file_role": "software_or_doc",
+      "bytes": 13246,
+      "sha256": "d1fd2e345c1424f957e27c865acc87934762fdc341d009b1325a666416ebc39c",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/run_inductive_benchmark.py",
+      "file_role": "software_or_doc",
+      "bytes": 87173,
+      "sha256": "0378a103f24bdc9a879099c332bf19247182fda669b0aabb0d2a02939ac9ae6c",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/core_benchmark/run_stats_and_calibration.py",
+      "file_role": "software_or_doc",
+      "bytes": 40855,
+      "sha256": "99b65edd14c446065e1809d3e56bcfd276c6fa8742091e358a4993e494c56ee8",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "scripts/figures/render_jcim_figures.py",
+      "file_role": "software_or_doc",
+      "bytes": 468633,
+      "sha256": "a28b546d7aad4f705b081d4cc0a15447d5bf9fb6c5b678ebb857e7bc144ee64c",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "file_role": "software_or_doc",
+      "bytes": 2154,
+      "sha256": "222c1959c26f8e44727580f919b42d9715f0f3b566de4d68b967341d0b6d06ed",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "verify_reproducibility_v2.py",
+      "file_role": "software_or_doc",
+      "bytes": 14588,
+      "sha256": "22dd4988065a0b06a25aff0f8c3d408802b002190c1e17783d0f109d12429786",
+      "spdx_license": "MIT"
+    },
+    {
+      "path": "FILE_LICENSES.tsv",
+      "file_role": "license_metadata",
+      "bytes": 20428,
+      "sha256": "e820ea0137b9c62a49e8082feac796ac23c1f960fc957fa799b2fd00cb59b37b",
+      "spdx_license": "CC-BY-4.0"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "TOC_Graphic": {
+    "width_in": 3.25,
+    "height_in": 1.75,
+    "width_mm": 82.55,
+    "height_mm": 44.45,
+    "pixels": [
+      1950,
+      1050
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 377305,
+    "pdf_bytes": 198347
+  },
+  "Figure_1": {
+    "width_in": 6.7717,
+    "height_in": 5.748,
+    "width_mm": 172.0,
+    "height_mm": 146.0,
+    "pixels": [
+      4062,
+      3448
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 1432043,
+    "pdf_bytes": 833253
+  },
+  "Figure_2": {
+    "width_in": 6.7717,
+    "height_in": 2.126,
+    "width_mm": 172.0,
+    "height_mm": 54.0,
+    "pixels": [
+      4062,
+      1275
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 441637,
+    "pdf_bytes": 172567
+  },
+  "Figure_3": {
+    "width_in": 6.7717,
+    "height_in": 4.9213,
+    "width_mm": 172.0,
+    "height_mm": 125.0,
+    "pixels": [
+      4062,
+      2952
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 582055,
+    "pdf_bytes": 84508
+  },
+  "Figure_4": {
+    "width_in": 6.7717,
+    "height_in": 6.378,
+    "width_mm": 172.0,
+    "height_mm": 162.0,
+    "pixels": [
+      4062,
+      3826
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 1563548,
+    "pdf_bytes": 770407
+  },
+  "Figure_5": {
+    "width_in": 6.7717,
+    "height_in": 5.8268,
+    "width_mm": 172.0,
+    "height_mm": 148.0,
+    "pixels": [
+      4062,
+      3496
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 737925,
+    "pdf_bytes": 156786
+  },
+  "Figure_6": {
+    "width_in": 6.7717,
+    "height_in": 6.6929,
+    "width_mm": 172.0,
+    "height_mm": 170.0,
+    "pixels": [
+      4062,
+      4015
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 817213,
+    "pdf_bytes": 151980
+  },
+  "Figure_S1": {
+    "width_in": 6.7717,
+    "height_in": 4.252,
+    "width_mm": 172.0,
+    "height_mm": 108.0,
+    "pixels": [
+      4062,
+      2551
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 543153,
+    "pdf_bytes": 59343
+  },
+  "Figure_S2": {
+    "width_in": 6.7717,
+    "height_in": 5.2756,
+    "width_mm": 172.0,
+    "height_mm": 134.0,
+    "pixels": [
+      4062,
+      3165
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 531206,
+    "pdf_bytes": 68333
+  },
+  "Figure_S3": {
+    "width_in": 6.7717,
+    "height_in": 3.3071,
+    "width_mm": 172.0,
+    "height_mm": 84.0,
+    "pixels": [
+      4062,
+      1984
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 303865,
+    "pdf_bytes": 52300
+  },
+  "Figure_S4": {
+    "width_in": 6.7717,
+    "height_in": 4.252,
+    "width_mm": 172.0,
+    "height_mm": 108.0,
+    "pixels": [
+      4062,
+      2551
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 621863,
+    "pdf_bytes": 63546
+  },
+  "Figure_S5": {
+    "width_in": 6.7717,
+    "height_in": 3.7795,
+    "width_mm": 172.0,
+    "height_mm": 96.0,
+    "pixels": [
+      4062,
+      2267
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 555474,
+    "pdf_bytes": 61713
+  },
+  "Figure_S6": {
+    "width_in": 6.7717,
+    "height_in": 4.5669,
+    "width_mm": 172.0,
+    "height_mm": 116.0,
+    "pixels": [
+      4062,
+      2740
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "png_bytes": 558593,
+    "pdf_bytes": 65945
+  }
+}

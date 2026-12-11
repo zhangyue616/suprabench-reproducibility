@@ -1,0 +1,10 @@
+# Upstream Data Sources and Third-Party Attributions
+
+1. **SupraBench & SupraBank:** Primary host-guest binding records originate from SupraBench (`https://huggingface.co/datasets/SupraBench/Binding-Affinity`, `CC-BY-4.0`, commit `fb68be0afb20a697ef8b3b06123428bf44e8c786`), with underlying experimental titrations attributed to SupraBank (`https://suprabank.org/`).
+2. **OpenFF Taproom & SAMPL6-SAMPL9 Blind Challenges:** Harmonized external isothermal titration calorimetry (ITC) benchmarks and starting SDF coordinates derive from pinned commits recorded in [data/external_itc/EXTERNAL_LICENSE_MANIFEST.json](data/external_itc/EXTERNAL_LICENSE_MANIFEST.json) with verbatim upstream license texts archived under `LICENSES/third_party/`:
+   - **OpenFF Taproom (`host-guest-benchmarks`):** `MIT`, Copyright (c) 2019 David R. Slochower (`LICENSES/third_party/OpenFF_Taproom_LICENSE.txt`).
+   - **SAMPL6:** `MIT`, Copyright (c) 2017 Mobley Lab at UC Irvine (`LICENSES/third_party/SAMPL6_LICENSE.txt`).
+   - **SAMPL7:** `MIT`, Copyright (c) 2019 Mobley Lab at UC Irvine (`LICENSES/third_party/SAMPL7_LICENSE.txt`) and `CC-BY-4.0` (`LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt`).
+   - **SAMPL8:** `MIT`, Copyright (c) 2020 samplchallenges (`LICENSES/third_party/SAMPL8_LICENSE.txt`) and `CC-BY-4.0` (`LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt`).
+   - **SAMPL9:** `MIT`, Copyright (c) 2021 The SAMPL Challenges (`LICENSES/third_party/SAMPL9_LICENSE.txt`) and `CC-BY-4.0` (`LICENSES/third_party/SAMPL7_9_LICENSE_CC_BY_4.0.txt`).
+3. **Pretrained Molecular Encoders (Not Redistributed):** Foundation-model evaluations reference pinned HuggingFace and GitHub checkpoints recorded in [results/foundation_models/fm_license_manifest.json](results/foundation_models/fm_license_manifest.json) (`MoLFormer-XL` `Apache-2.0` via HuggingFace card metadata; `Uni-Mol` `MIT` via upstream GitHub repository; `ChemBERTa-2` `MIT` inferred from the upstream DeepChem repository `https://github.com/deepchem/deepchem/blob/master/LICENSE`, noting `card_license: null` on the HuggingFace model cards). No model weights or third-party Python packages are bundled.

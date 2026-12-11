@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "fold_tested": "double_cold/seed_0",
+  "n_test_poisoned": 102,
+  "perturbation_added": 1000.0,
+  "checks": {
+    "ridge_max_abs_diff": 0.0,
+    "ridge_alpha_equal": true,
+    "mlp_max_abs_diff": 0.0,
+    "mlp_hpo_equal": true,
+    "rf_max_abs_diff": 0.0,
+    "rf_hpo_equal": true,
+    "chemberta_ft_max_abs_diff": 0.0
+  },
+  "seconds": 310.0
+}

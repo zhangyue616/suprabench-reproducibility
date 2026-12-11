@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "fold_id": "double_cold/seed_0",
+  "poison_added_to_outer_test_log10_Ka": 1000.0,
+  "n_train": 1448,
+  "n_test": 102,
+  "inner_k": 4,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_abs_diff": 0.0,
+  "models": {
+    "FM2026_GuestFormula_RF": {
+      "max_abs_diff": 0.0,
+      "seed_max_abs_diff": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bitwise_predictions_equal": true,
+      "selected_hyperparameters_equal": true,
+      "original_hyperparameters": {
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "poisoned_hyperparameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "max_depth": 12
+      }
+    },
+    "ECFP_Chiral_RF": {
+      "max_abs_diff": 0.0,
+      "seed_max_abs_diff": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bitwise_predictions_equal": true,
+      "selected_hyperparameters_equal": true,
+      "original_hyperparameters": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "poisoned_hyperparameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "max_depth": null
+      }
+    },
+    "3D_OpenPore_FullComp_RF": {
+      "max_abs_diff": 0.0,
+      "seed_max_abs_diff": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bitwise_predictions_equal": true,
+      "selected_hyperparameters_equal": true,
+      "original_hyperparameters": {
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "n_estimators": 300
+      },
+      "poisoned_hyperparameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1,
+        "max_depth": 12
+      }
+    }
+  },
+  "verification": {
+    "passed": true,
+    "csv_rows": {
+      "c1_franks_masson_internal.csv": 228,
+      "c1_franks_masson_external.csv": 51,
+      "c1_treeshap_kcal_by_family.csv": 2538,
+      "c2_chirality_pairs_and_models.csv": 1303,
+      "c2_chirality_cold_eval.csv": 219,
+      "c2_protonation_and_medium_strata.csv": 6693,
+      "c3_macrocycle_open_pore_audit.csv": 4751,
+      "c3_open_pore_3d_internal.csv": 219,
+      "c3_open_pore_3d_external.csv": 82,
+      "c3_open_pore_paired_bootstrap.csv": 15,
+      "c4_maximin_chemical_mechanism.csv": 12364,
+      "c4_catalog_10reagent_panel.csv": 48,
+      "c4_applicability_domain_physics.csv": 250
+    },
+    "missing_nonfinite_serialized_cells": 0,
+    "internal_test_appearances": {
+      "row_random": 2383,
+      "host_cold": 2383,
+      "guest_cold": 2383,
+      "double_cold": 1716,
+      "family_cold": 2383
+    },
+    "external_itc_measurements": 178,
+    "external_cohort_measurements": {
+      "ext_itc_pair_disjoint_all_81": 81,
+      "ext_itc_guest_and_pair_disjoint_44": 44,
+      "ext_itc_SAMPL7_9_unseen_modified_CDs_21": 21,
+      "ext_itc_SAMPL7_TrimerTrip_clip_16": 16,
+      "ext_ood_cyclodextrin_all_itc_71": 71,
+      "ext_ood_cucurbituril_all_itc_48": 48,
+      "ext_itc_host_disjoint_all_37": 37,
+      "ext_itc_all_178": 178,
+      "ext_ood_cavitand_all_itc_46": 46,
+      "ext_ood_cavitand_OA_TEMOA_itc": 37,
+      "ext_ood_pillararene_WP6_itc_13": 13,
+      "ext_itc_SAMPL9_WP6_pair_disjoint_10": 10
+    },
+    "c4_draw_counts": {
+      "cohort_design_k_cells": 8,
+      "draws_per_cell": 1500
+    },
+    "c4_probe_count": 10
+  }
+}

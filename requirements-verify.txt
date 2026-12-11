@@ -1,0 +1,5 @@
+# Minimal dependencies required to run standalone verify_reproducibility_v2.py
+# Canonical SHA-256 molecular identities were generated with RDKit 2026.03.6.
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17.0

@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0.0",
+  "generated_utc": "2026-12-08T03:53:27Z",
+  "zero_paid_apis": true,
+  "all_permissive_open_source": true,
+  "allowed_licenses": [
+    "MIT",
+    "Apache-2.0"
+  ],
+  "runtime_environment": {
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "cuda_device": "NVIDIA L4",
+    "transformers_version": "5.24.1",
+    "rdkit_version": "2026.09.3"
+  },
+  "conformer_3d_protocol": {
+    "seed": 20261207,
+    "total_unique_molecules": 1494,
+    "suprabench_unique_hosts": 189,
+    "suprabench_unique_guests": 1164,
+    "external_unique_molecules": 166,
+    "valid_3d_heavy_atom_coverage_pct": 100.0,
+    "embed_method_breakdown": {
+      "ETKDGv3_std": 1331,
+      "ETKDGv3_randomCoords_seed20261207": 162,
+      "2D_lifted_UFF_seed20261207": 1
+    },
+    "force_field_breakdown": {
+      "MMFF94_rc0": 1101,
+      "MMFF94_rc1": 208,
+      "UFF_rc0": 103,
+      "unoptimized": 56,
+      "UFF_rc1": 26
+    }
+  },
+  "foundation_models": [
+    {
+      "model_key": "ChemBERTa2_MTR",
+      "modality": "1D_SMILES_Transformer",
+      "hf_repo_id": "DeepChem/ChemBERTa-77M-MTR",
+      "hf_commit_sha": "66b895cab8adebea0cb59a8effa66b2020f204ca",
+      "spdx_license": "MIT",
+      "license_verification": "DeepChem repository MIT license (https://github.com/deepchem/deepchem/blob/master/LICENSE); Ahmad et al. 2022 ChemBERTa-2",
+      "hf_card_meta": {
+        "id": "DeepChem/ChemBERTa-77M-MTR",
+        "sha": "66b895cab8adebea0cb59a8effa66b2020f204ca",
+        "card_license": null,
+        "license_tags": []
+      },
+      "num_parameters": 3279600,
+      "embedding_dim": 384,
+      "pooling": "cls_token_0",
+      "max_determinism_abs_diff": 0.0,
+      "encode_seconds": 9.21,
+      "license_basis": "inferred from upstream DeepChem code repository (MIT); HuggingFace card_license is null"
+    },
+    {
+      "model_key": "ChemBERTa2_MLM",
+      "modality": "1D_SMILES_Transformer",
+      "hf_repo_id": "DeepChem/ChemBERTa-77M-MLM",
+      "hf_commit_sha": "ed8a5374f2024ec8da53760af91a33fb8f6a15ff",
+      "spdx_license": "MIT",
+      "license_verification": "DeepChem repository MIT license (https://github.com/deepchem/deepchem/blob/master/LICENSE); Ahmad et al. 2022 ChemBERTa-2",
+      "hf_card_meta": {
+        "id": "DeepChem/ChemBERTa-77M-MLM",
+        "sha": "ed8a5374f2024ec8da53760af91a33fb8f6a15ff",
+        "card_license": null,
+        "license_tags": []
+      },
+      "num_parameters": 3279600,
+      "embedding_dim": 384,
+      "pooling": "attention_masked_mean",
+      "max_determinism_abs_diff": 0.0,
+      "encode_seconds": 7.44,
+      "license_basis": "inferred from upstream DeepChem code repository (MIT); HuggingFace card_license is null"
+    },
+    {
+      "model_key": "MoLFormer_XL",
+      "modality": "1D_SMILES_LinearAttention_RoPE_Transformer",
+      "hf_repo_id": "ibm-research/MoLFormer-XL-both-10pct",
+      "hf_revision_loaded": "main",
+      "hf_commit_sha": "361063d0ad524ef77cf39b08469f6be770dc550f",
+      "spdx_license": "Apache-2.0",
+      "license_verification": "HuggingFace cardData.license == apache-2.0 and modeling_molformer.py Apache-2.0 header",
+      "hf_card_meta": {
+        "id": "ibm-research/MoLFormer-XL-both-10pct",
+        "sha": "361063d0ad524ef77cf39b08469f6be770dc550f",
+        "card_license": "apache-2.0",
+        "license_tags": [
+          "license:apache-2.0"
+        ]
+      },
+      "smiles_preprocessing": "RDKit canonical non-isomeric SMILES (matching IBM ZINC+PubChem pretraining)",
+      "deterministic_eval": true,
+      "num_parameters": 44375040,
+      "embedding_dim": 768,
+      "pooling": "pooler_output (attention-masked mean after final LayerNorm)",
+      "max_determinism_abs_diff": 0.0,
+      "encode_seconds": 16.63
+    },
+    {
+      "model_key": "UniMol_3D",
+      "modality": "3D_SE3_Invariant_Conformer_Transformer",
+      "hf_repo_id": "dptech/Uni-Mol-Models",
+      "hf_commit_sha": "9f19c45c718192888a1c8a1c905f69f0755ea502",
+      "checkpoint_filename": "mol_pre_no_h_220816.pt",
+      "checkpoint_sha256": "da27196af09a8c6d089e10b7764b6a716bcc33da227fc118f5b45b0e484585e9",
+      "dictionary_filename": "mol.dict.txt",
+      "dictionary_sha256": "94135cb9a9198f988de684cb61e2c372882a3bd59b8320effbae704c38057127",
+      "wrapper_package": "unimol_tools==0.1.6",
+      "spdx_license": "MIT",
+      "license_verification": "dptech/Uni-Mol-Models cardData.license == mit; deepmodeling/Uni-Mol MIT; deepmodeling/unimol_tools MIT",
+      "hf_card_meta": {
+        "id": "dptech/Uni-Mol-Models",
+        "sha": "9f19c45c718192888a1c8a1c905f69f0755ea502",
+        "card_license": "mit",
+        "license_tags": [
+          "license:mit"
+        ]
+      },
+      "max_atoms_configured": 512,
+      "max_heavy_atoms_in_dataset": 405,
+      "remove_hs": true,
+      "num_parameters": 47331139,
+      "embedding_dim": 512,
+      "pooling": "cls_repr (3D distance-biased Transformer BOS token)",
+      "max_determinism_abs_diff": 0.0,
+      "encode_seconds": 16.73
+    }
+  ],
+  "analysis_module": "Pretrained 1D-SMILES and 3D Molecular Encoders"
+}
